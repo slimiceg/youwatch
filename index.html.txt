@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filmová platforma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎥 Moje filmová platforma</h1>
+    <nav>
+      <button onclick="loadFilm('https://example.com/embed/film1')">Film 1</button>
+      <button onclick="loadFilm('https://example.com/embed/film2')">Film 2</button>
+    </nav>
+  </header>
+
+  <main>
+    <iframe id="filmFrame" src="" allowfullscreen></iframe>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Petrova platforma</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

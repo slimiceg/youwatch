@@ -1,0 +1,3 @@
+function loadFilm(url) {
+  document.getElementById('filmFrame').src = url;
+}
